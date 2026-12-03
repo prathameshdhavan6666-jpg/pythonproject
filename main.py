@@ -13,6 +13,8 @@ x = np.array([
 ])
 
 print(x.shape)
+fsdf
+
 
 y = np.array([3, 4, 5, 6])
 
