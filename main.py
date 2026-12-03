@@ -12,6 +12,8 @@ x = np.array([
     [[3], [4], [5]]
 ])
 
+print(x.shape)
+
 y = np.array([3, 4, 5, 6])
 
 model = Sequential([
